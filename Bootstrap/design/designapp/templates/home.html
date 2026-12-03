@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dribbble Clone – Discover the world’s top designers</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg bg-white border-bottom sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold fst-italic fs-3 text-danger" href="#">dribbble</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active fw-semibold" href="#shots">Inspiration</a></li>
+          <li class="nav-item"><a class="nav-link fw-semibold" href="#categories">Categories</a></li>
+          <li class="nav-item"><a class="nav-link fw-semibold" href="#features">Hire Designers</a></li>
+          <li class="nav-item"><a class="nav-link fw-semibold" href="#cta">Join</a></li>
+        </ul>
+        <form class="d-flex me-lg-3 mb-2 mb-lg-0" role="search">
+          <input class="form-control rounded-pill bg-light border-0" type="search" placeholder="Search" aria-label="Search">
+        </form>
+        <a href="#" class="btn btn-link text-dark text-decoration-none fw-semibold">Log in</a>
+        <a href="#cta" class="btn btn-dark rounded-pill px-4 fw-semibold">Sign up</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="bg-warning-subtle py-5">
+    <div class="container py-lg-5">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <h1 class="display-3 fw-bold lh-1 mb-4">Discover the world’s top designers &amp; creatives</h1>
+          <p class="lead text-secondary mb-4">Dribbble is the leading destination to find and showcase creative work and the home of the world’s best design professionals.</p>
+          <form class="row g-2 mb-3">
+            <div class="col-sm-8">
+              <input type="search" class="form-control form-control-lg rounded-pill" placeholder="What are you looking for?" aria-label="Search designs">
+            </div>
+            <div class="col-sm-4 d-grid">
+              <button type="button" class="btn btn-danger btn-lg rounded-pill">Search</button>
+            </div>
+          </form>
+          <p class="small text-secondary mb-0">Popular: <a href="#" class="link-dark">landing page</a>, <a href="#" class="link-dark">logo</a>, <a href="#" class="link-dark">mobile app</a>, <a href="#" class="link-dark">illustration</a></p>
+        </div>
+        <div class="col-lg-6">
+          <div class="row g-3">
+            <div class="col-6">
+              <img src="https://picsum.photos/seed/dribbble-a/600/700" class="img-fluid rounded-4 shadow-sm w-100" alt="Featured design shot one">
+            </div>
+            <div class="col-6">
+              <img src="https://picsum.photos/seed/dribbble-b/600/500" class="img-fluid rounded-4 shadow-sm w-100 mb-3" alt="Featured design shot two">
+              <img src="https://picsum.photos/seed/dribbble-c/600/450" class="img-fluid rounded-4 shadow-sm w-100" alt="Featured design shot three">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Categories -->
+  <section id="categories" class="py-5 bg-white border-bottom">
+    <div class="container">
+      <div class="d-flex flex-wrap justify-content-center gap-2">
+        <button type="button" class="btn btn-dark rounded-pill">Discover</button>
+        <button type="button" class="btn btn-outline-secondary rounded-pill">Animation</button>
+        <button type="button" class="btn btn-outline-secondary rounded-pill">Branding</button>
+        <button type="button" class="btn btn-outline-secondary rounded-pill">Illustration</button>
+        <button type="button" class="btn btn-outline-secondary rounded-pill">Mobile</button>
+        <button type="button" class="btn btn-outline-secondary rounded-pill">Print</button>
+        <button type="button" class="btn btn-outline-secondary rounded-pill">Product Design</button>
+        <button type="button" class="btn btn-outline-secondary rounded-pill">Typography</button>
+        <button type="button" class="btn btn-outline-secondary rounded-pill">Web Design</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Shots grid -->
+  <section id="shots" class="py-5 bg-light">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2 class="fw-bold mb-0">Popular shots</h2>
+        <a href="#" class="btn btn-outline-dark rounded-pill btn-sm">View all</a>
+      </div>
+      <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4">
+
+        <div class="col">
+          <div class="card border-0 bg-transparent h-100">
+            <img src="https://picsum.photos/seed/shot1/800/600" class="card-img-top rounded-4" alt="Banking app concept">
+            <div class="card-body px-0 d-flex justify-content-between align-items-center">
+              <div class="d-flex align-items-center gap-2">
+                <img src="https://i.pravatar.cc/40?img=1" class="rounded-circle" width="32" height="32" alt="Designer avatar">
+                <span class="fw-semibold small">Maya Rivera</span>
+                <span class="badge text-bg-dark">PRO</span>
+              </div>
+              <span class="small text-secondary">❤ 1.2k &nbsp; 👁 24k</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card border-0 bg-transparent h-100">
+            <img src="https://picsum.photos/seed/shot2/800/600" class="card-img-top rounded-4" alt="Travel website landing page">
+            <div class="card-body px-0 d-flex justify-content-between align-items-center">
+              <div class="d-flex align-items-center gap-2">
+                <img src="https://i.pravatar.cc/40?img=5" class="rounded-circle" width="32" height="32" alt="Designer avatar">
+                <span class="fw-semibold small">Leo Tanaka</span>
+              </div>
+              <span class="small text-secondary">❤ 860 &nbsp; 👁 15k</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card border-0 bg-transparent h-100">
+            <img src="https://picsum.photos/seed/shot3/800/600" class="card-img-top rounded-4" alt="Brand identity system">
+            <div class="card-body px-0 d-flex justify-content-between align-items-center">
+              <div class="d-flex align-items-center gap-2">
+                <img src="https://i.pravatar.cc/40?img=8" class="rounded-circle" width="32" height="32" alt="Designer avatar">
+                <span class="fw-semibold small">Studio Noor</span>
+                <span class="badge text-bg-dark">TEAM</span>
+              </div>
+              <span class="small text-secondary">❤ 2.1k &nbsp; 👁 40k</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card border-0 bg-transparent h-100">
+            <img src="https://picsum.photos/seed/shot4/800/600" class="card-img-top rounded-4" alt="Character illustration">
+            <div class="card-body px-0 d-flex justify-content-between align-items-center">
+              <div class="d-flex align-items-center gap-2">
+                <img src="https://i.pravatar.cc/40?img=9" class="rounded-circle" width="32" height="32" alt="Designer avatar">
+                <span class="fw-semibold small">Priya Nair</span>
+              </div>
+              <span class="small text-secondary">❤ 540 &nbsp; 👁 9k</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card border-0 bg-transparent h-100">
+            <img src="https://picsum.photos/seed/shot5/800/600" class="card-img-top rounded-4" alt="Fitness mobile app UI">
+            <div class="card-body px-0 d-flex justify-content-between align-items-center">
+              <div class="d-flex align-items-center gap-2">
+                <img src="https://i.pravatar.cc/40?img=12" class="rounded-circle" width="32" height="32" alt="Designer avatar">
+                <span class="fw-semibold small">Jonas Weber</span>
+                <span class="badge text-bg-dark">PRO</span>
+              </div>
+              <span class="small text-secondary">❤ 970 &nbsp; 👁 18k</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card border-0 bg-transparent h-100">
+            <img src="https://picsum.photos/seed/shot6/800/600" class="card-img-top rounded-4" alt="Typography poster">
+            <div class="card-body px-0 d-flex justify-content-between align-items-center">
+              <div class="d-flex align-items-center gap-2">
+                <img src="https://i.pravatar.cc/40?img=15" class="rounded-circle" width="32" height="32" alt="Designer avatar">
+                <span class="fw-semibold
