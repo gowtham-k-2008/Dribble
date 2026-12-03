@@ -37,5 +37,7 @@ Publish the website in the LocalHost.
 
 PROGRAM :
 OUTPUT:
+<img width="1920" height="1080" alt="Screenshot (49)" src="https://github.com/user-attachments/assets/f6f671d9-9eb4-4985-9186-330cadfa8b55" />
+
 RESULT:
 The project for responsive web design in creating a clone of dribble.com is completed successfully.
